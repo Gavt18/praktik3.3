@@ -1,0 +1,313 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    background-color: #222222;
+    padding: 20px;
+}
+
+.logo {
+    color: red;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.navigation a:hover {
+    color: red;
+}
+
+.hero {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 20px;
+}
+
+.hero h2 {
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.hero-button:hover {
+    background-color: darkred;
+}
+
+.about, .categories, .gallery, .advantages {
+    padding: 40px 8%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.category-card {
+    background-color: white;
+    padding: 40px 10px;
+    text-align: center;
+    border: 1px solid #cccccc;
+}
+
+.category-card:hover {
+    background-color: #dddddd;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    background-color: #333333;
+    color: white;
+    min-height: 150px;
+    display: grid;
+    place-items: center;
+}
+
+.gallery-item:hover {
+    background-color: #990000;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.advantage {
+    background-color: white;
+    padding: 30px 10px;
+    text-align: center;
+    border: 1px solid #cccccc;
+}
+
+.advantage:hover {
+    background-color: #dddddd;
+}
+
+.footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer h2 {
+    color: red;
+}
+
+.footer p {
+    margin: 15px;
+}
+
+.footer a {
+    color: white;
+}
+
+.footer a:hover {
+    color: red;
+}
+
+.logo:hover {
+    color: white;
+}
+
+@keyframes move {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.logo {
+    animation: blink 3s infinite;
+}
+
+@media (max-width: 768px) {
+    .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .navigation {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .category-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.navigation a:nth-child(1):hover {
+    transform: scale(1.1);
+}
+
+.navigation a:nth-child(2):hover {
+    background-color: #555;
+}
+
+.navigation a:nth-child(3):hover {
+    text-decoration: underline;
+}
+
+.navigation a:nth-child(4):hover {
+    letter-spacing: 2px;
+}
+
+.category-card:nth-child(1):hover {
+    transform: scale(1.05);
+}
+
+.category-card:nth-child(2):hover {
+    color: red;
+}
+
+.category-card:nth-child(3):hover {
+    border-color: red;
+}
+
+.category-card:nth-child(4):hover {
+    letter-spacing: 1px;
+}
+
+.gallery-item:nth-child(1):hover {
+    transform: scale(1.05);
+}
+
+.gallery-item:nth-child(2):hover {
+    opacity: 0.7;
+}
+
+.gallery-item:nth-child(3):hover {
+    border: 3px solid red;
+}
+
+.gallery-item:nth-child(4):hover {
+    border-radius: 15px;
+}
+
+.gallery-item:nth-child(5):hover {
+    filter: brightness(0.7);
+}
+
+.gallery-item:nth-child(6):hover {
+    transform: translateY(-8px);
+}
+
+.advantage:nth-child(1):hover {
+    transform: translateX(5px);
+}
+
+.advantage:nth-child(2):hover {
+    color: red;
+}
+
+.advantage:nth-child(3):hover {
+    border-radius: 15px;
+}
+
+.footer a:hover {
+    font-size: 18px;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.hero-button:hover {
+    letter-spacing: 2px;
+}
